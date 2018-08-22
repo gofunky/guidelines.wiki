@@ -31,12 +31,6 @@ This is a list of recommended services and configurations to use per language:
 | -
 | -
 |-
-| [[Travis CI]]
-| +
-| -
-| -
-| -
-|-
 | [[Docker Hub]]
 | -
 | (*)
@@ -44,6 +38,18 @@ This is a list of recommended services and configurations to use per language:
 | -
 |-
 | [[Codecov]]
+| +
+| -
+| -
+| -
+|-
+| [[GoDoc]]
+| +
+| -
+| -
+| -
+|-
+| [[Go Report Card]]
 | +
 | -
 | -
@@ -60,6 +66,12 @@ This is a list of recommended services and configurations to use per language:
 | -
 | -
 | (*)
+|-
+| [[Fossa]]
+| (*)
+| -
+| -
+| -
 |-
 | [[Dependabot]]
 | +
