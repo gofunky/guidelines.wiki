@@ -19,6 +19,48 @@ This is a list of recommended services and configurations to use per language:
 | -
 | -
 |-
+| [[Google Cloud Build]]
+| -
+| (*)
+| -
+| -
+|-
+| [[Travis CI]]
+| +
+| -
+| -
+| -
+|-
+| [[Travis CI]]
+| +
+| -
+| -
+| -
+|-
+| [[Docker Hub]]
+| -
+| (*)
+| -
+| -
+|-
+| [[Codecov]]
+| +
+| -
+| -
+| -
+|-
+| [[Synk]]
+| +
+| +
+| -
+| -
+|-
+| [[Backstroke]]
+| -
+| -
+| -
+| (*)
+|-
 | [[Dependabot]]
 | +
 | +
