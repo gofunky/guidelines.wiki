@@ -1,0 +1,27 @@
+This is a list of recommended services and configurations to use per language:
+
+{| class="wikitable"
+! Services
+! Golang
+! Docker
+! Helm
+! Git
+|-
+| [[CircleCI]]
+| goorb
+| dockerorb
+| helmorb
+| -
+|-
+| [[Codacy]]
+| +
+| -
+| -
+| -
+|-
+| [[Dependabot]]
+| +
+| +
+| -
+| -
+|}
