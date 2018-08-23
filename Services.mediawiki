@@ -61,12 +61,6 @@ This is a list of recommended services and configurations to use per language:
 | -
 | -
 |-
-| [[Synk]]
-| +
-| +
-| -
-| -
-|-
 | [[Backstroke]]
 | -
 | -
