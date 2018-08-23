@@ -1,3 +1,7 @@
+### What does it do?
+It automatically updates dependencies in Dockerfiles' `FROM` instructions and go dep dependencies.
+### When to use?
+If `Gopkg.toml` or `Dockerfile*` exist in the repository.
 ### How to use?
 1. [Add project](https://app.dependabot.com/accounts/gofunky/repos)
 1. Add languages
