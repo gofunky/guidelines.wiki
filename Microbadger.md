@@ -1,3 +1,7 @@
+### What does it do?
+It creates badges from the labels of a Docker build.
+### When to use?
+Once Docker images are built and pushed to a repository.
 ### How to use?
 1. [Add labels](https://microbadger.com/labels) to the Dockerfile and CI
 1. Visit https://microbadger.com/images/gofunky/{repository}
