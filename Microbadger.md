@@ -7,3 +7,8 @@ Once Docker images are built and pushed to a repository.
 1. Visit https://microbadger.com/images/gofunky/{repository}
 1. (Optional) Get the webhook and install it in the Docker Hub
 1. Get the badges and add them to the README
+### Badge code
+```Markdown
+[![](https://images.microbadger.com/badges/version/gofunky/guidelines.svg)](https://microbadger.com/images/gofunky/guidelines "Docker Version")
+[![](https://images.microbadger.com/badges/image/gofunky/guidelines.svg)](https://microbadger.com/images/gofunky/guidelines "Docker Layers")
+```
