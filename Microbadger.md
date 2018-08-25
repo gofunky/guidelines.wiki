@@ -9,6 +9,6 @@ Once Docker images are built and pushed to a repository.
 1. Get the badges and add them to the README
 ### Badge code
 ```Markdown
-[![](https://images.microbadger.com/badges/version/gofunky/guidelines.svg)](https://microbadger.com/images/gofunky/guidelines "Docker Version")
-[![](https://images.microbadger.com/badges/image/gofunky/guidelines.svg)](https://microbadger.com/images/gofunky/guidelines "Docker Layers")
+[![Microbadger Version](https://images.microbadger.com/badges/version/gofunky/guidelines.svg)](https://microbadger.com/images/gofunky/guidelines "Docker Version")
+[![Microbadger Layers](https://images.microbadger.com/badges/image/gofunky/guidelines.svg)](https://microbadger.com/images/gofunky/guidelines "Docker Layers")
 ```
