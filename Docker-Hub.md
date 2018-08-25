@@ -14,3 +14,7 @@ Option 1 is to be used if the Dockerfiles' images' are published by other CIs. O
 **Option 2: Use automatic builds**
 1. [Create an automated build](https://hub.docker.com/add/automated-build/gofunky/github/orgs/) from the repository in the correct Docker Hub organization
 1. Give it a star
+### Badge code
+```Markdown
+[![Docker Pulls](https://img.shields.io/docker/pulls/gofunky/guidelines.svg)](https://hub.docker.com/r/gofunky/guidelines)
+```
