@@ -9,4 +9,5 @@ Always
 ```Markdown
 ![GitHub License](https://img.shields.io/github/license/gofunky/guidelines.svg)
 ![GitHub last commit](https://img.shields.io/github/last-commit/gofunky/guidelines.svg)
+![Libraries.io for GitHub](https://img.shields.io/librariesio/github/gofunky/guidelines.svg)
 ```
