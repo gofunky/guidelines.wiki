@@ -7,7 +7,10 @@ Always
 1. Add some of the following badges that are applicable.
 ### Badge code
 ```Markdown
-![GitHub License](https://img.shields.io/github/license/gofunky/guidelines.svg)
+[![GitHub License](https://img.shields.io/github/license/gofunky/guidelines.svg)](https://github.com/gofunky/guidelines/blob/master/LICENSE)
 ![GitHub last commit](https://img.shields.io/github/last-commit/gofunky/guidelines.svg)
-![Libraries.io for GitHub](https://img.shields.io/librariesio/github/gofunky/guidelines.svg)
+```
+### For orbs:
+```
+[![Orb Docs](https://img.shields.io/badge/orb-docs-blue.svg)](https://circleci.com/orbs/registry/orb/gofunky/guidelines)
 ```
