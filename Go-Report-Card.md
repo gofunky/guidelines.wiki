@@ -6,3 +6,6 @@ Once golang is used.
 1. Add the badge
 1. Add hooks?
 ### Badge code
+```Markdown
+[![Go Report Card](https://goreportcard.com/badge/github.com/gofunky/guidelines)](https://goreportcard.com/report/github.com/gofunky/guidelines)
+```
