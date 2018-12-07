@@ -8,7 +8,7 @@ Always
 ### Badge code
 ```Markdown
 [![GitHub License](https://img.shields.io/github/license/gofunky/guidelines.svg)](https://github.com/gofunky/guidelines/blob/master/LICENSE)
-![GitHub last commit](https://img.shields.io/github/last-commit/gofunky/guidelines.svg)
+[![GitHub last commit](https://img.shields.io/github/last-commit/gofunky/guidelines.svg)](https://github.com/gofunky/guidelines/commits/master)
 ```
 ### For orbs:
 ```
