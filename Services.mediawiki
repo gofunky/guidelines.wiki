@@ -13,10 +13,10 @@ This is a list of recommended services and configurations to use per language:
 | helmorb
 | -
 |-
-| [[Codacy]]
+| [[CodeFactor]]
 | +
-| -
-| -
+| +
+| +
 | -
 |-
 | [[Google Cloud Build]]
