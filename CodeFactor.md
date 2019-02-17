@@ -6,6 +6,7 @@ Once a programming language is involved.
 1. [Add Repository](https://www.codefactor.io/repository/new)
 1. Add the badge
 
+### Badge code
 ```Markdown
 [![CodeFactor](https://www.codefactor.io/repository/github/gofunky/guidelines/badge)](https://www.codefactor.io/repository/github/gofunky/guidelines)
 ```
